@@ -31,24 +31,29 @@
 ### 4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ### 5.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
-## OUTPUT :
-
-## Support Removal Process
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/772fb2a3-62b2-4654-8777-d06c89da300e)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/54ddd8f1-cf4e-4812-9573-129f16839b59)
-
-## UV Curing of 3D printed part
-![1234_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/b8aaa899-f319-4192-9dd7-126717137bfd)
-![1234_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/5fa69c3d-4e61-4226-b2ad-b0765c0cd498)
-
-## Heat Treatment of 3D printed part
-![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
-![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1098" height="649" alt="WhatsApp Image 2026-12-08 at 9 28 17 PM (2)" src="https://github.com/user-attachments/assets/497de8de-1acb-45bb-8ae1-0351d1b40a30" />
+
+
+<img width="1097" height="613" alt="WhatsApp Image 2026-12-08 at 9 28 18 PM" src="https://github.com/user-attachments/assets/f3dd9a4c-7cb5-4aa6-b36d-a4d4b102ed0e" />
+
+
+<img width="1103" height="612" alt="WhatsApp Image 2026-12-08 at 9 28 18 PM (1)" src="https://github.com/user-attachments/assets/886b85d8-f0d1-425f-be94-12473ca39345" />
+
+
+<img width="1090" height="607" alt="WhatsApp Image 2026-12-08 at 9 28 18 PM (2)" src="https://github.com/user-attachments/assets/cdc48d55-28cd-4568-931d-093df8e1121b" />
+
+
+<img width="1081" height="607" alt="WhatsApp Image 2026-12-08 at 9 28 19 PM" src="https://github.com/user-attachments/assets/94bbec58-c4ad-4a38-8807-06ddc1fd2fbb" />
+
+
+<img width="1083" height="631" alt="WhatsApp Image 2026-12-08 at 9 28 19 PM (1)" src="https://github.com/user-attachments/assets/a9286dc6-18e5-4728-aa3a-bd7146827aac" />
+
+
+### Name:B.A.SHARVESHJI
+### Register Number:26018314
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
